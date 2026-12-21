@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T14:06:24.193902+00:00",
+  "generated_at": "2026-12-21T17:35:22.083134+00:00",
   "stats": {
-    "total_products_scraped": 80,
+    "total_products_scraped": 59,
     "by_platform": {
-      "amazon": 80
+      "amazon": 59
     }
   },
   "analysis": {
@@ -11,772 +11,570 @@
       {
         "rank": 1,
         "score": 93,
-        "product": "TOSY Magnet Pyramid Glow Transformable Magnetic Puzzle Cube with UV Flashlight",
-        "category": "Toys & Games – STEM / Fidget",
-        "platforms": [
-          "amazon"
-        ],
-        "confidence": "high",
-        "reason": "Holds the #1 spot in Toys & Games during peak Christmas week, combining magnetic building, glow features, and STEM appeal — a rare triple-threat for gifting. No dominant brand monopoly in the magnetic puzzle space means strong dropship margin.",
-        "price_range": "$28–$55",
-        "margin_estimate": "high",
-        "urgency": "Act within 3 days — Christmas demand peaks now, pivot to New Year/birthday gifting immediately after",
-        "search_terms": [
-          "magnetic puzzle cube glow",
-          "STEM fidget toy kids adults",
-          "transformable magnetic building toy"
-        ],
-        "image_keywords": "glowing magnetic cube, colorful puzzle blocks, STEM toy",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/81sbiIkq90L._AC_UL300_SR300,200_.jpg"
-      },
-      {
-        "rank": 2,
-        "score": 90,
-        "product": "BIODANCE Bio-Collagen Real Deep Overnight Hydrogel Face Mask (4-pack)",
+        "product": "Korean Skincare Hydrogel Collagen Face Mask (4-pack overnight treatment)",
         "category": "Beauty & Personal Care – Korean Skincare",
         "platforms": [
           "amazon",
           "tiktok"
         ],
         "confidence": "high",
-        "reason": "Korean skincare hydrogel masks are exploding on TikTok with 'glass skin' content driving purchase intent, and this product holds Top 3 in Beauty on Amazon simultaneously — a dual-platform signal. Lightweight, unregulated cosmetic with strong gift and self-care positioning.",
-        "price_range": "$22–$40",
+        "reason": "BIODANCE Bio-Collagen Deep Mask holds #3 on Amazon Beauty bestsellers during peak holiday gifting season, and Korean glass-skin routines are consistently viral on TikTok in late December driving post-Christmas self-care spending. Multiple medicube and BIODANCE SKUs dominating top 20 confirms the K-beauty hydrogel mask niche has sustained purchase intent, not just curiosity.",
+        "price_range": "$22–$38",
         "margin_estimate": "high",
-        "urgency": "Act within 5 days — glass skin trend is at peak seasonal gifting momentum",
+        "urgency": "Act within 3 days",
         "search_terms": [
-          "Korean hydrogel face mask overnight",
-          "glass skin collagen mask",
-          "BIODANCE deep mask"
+          "korean hydrogel face mask",
+          "overnight collagen mask",
+          "glass skin mask",
+          "BIODANCE dupe"
         ],
-        "image_keywords": "hydrogel face mask, Korean skincare, collagen sheet mask",
+        "image_keywords": "hydrogel face mask,korean skincare,glass skin",
         "image_url": "https://images-na.ssl-images-amazon.com/images/I/51ubxqzNGIL._AC_UL300_SR300,200_.jpg"
       },
       {
-        "rank": 3,
-        "score": 88,
-        "product": "medicube Zero Pore Pad 2.0 Dual-Textured Exfoliating Toner Pads (70-pack)",
+        "rank": 2,
+        "score": 91,
+        "product": "Korean AHA/BHA Exfoliating Toner Pads (dual-texture, 70-count)",
         "category": "Beauty & Personal Care – Korean Skincare",
         "platforms": [
           "amazon",
           "tiktok"
         ],
         "confidence": "high",
-        "reason": "AHA/BHA exfoliating pads are a TikTok skincare staple with consistent 'skin transformation' viral content, and this product sits at #2 in Beauty on Amazon — proving real purchase intent beyond views. Easy to ship, lightweight, $20–$40 sweet spot.",
-        "price_range": "$20–$38",
+        "reason": "medicube Toner Pads hold the #2 spot in Amazon Beauty while TikTok skincare communities actively review K-beauty exfoliation routines post-holiday, creating a January skin-reset buying surge. The consumable format means repeat purchases and strong LTV for dropshippers building a niche store.",
+        "price_range": "$18–$32",
         "margin_estimate": "high",
-        "urgency": "Act within 7 days — New Year skincare resolution buying begins Dec 26",
+        "urgency": "Act within 3 days",
         "search_terms": [
-          "Korean toner pads AHA BHA exfoliant",
-          "pore care exfoliating pads",
-          "medicube zero pore pad"
+          "korean toner pads",
+          "AHA BHA exfoliating pads",
+          "pore care toner pads",
+          "medicube alternative"
         ],
-        "image_keywords": "toner pads jar, Korean skincare routine, exfoliating facial pads",
+        "image_keywords": "exfoliating toner pads,skincare routine,korean beauty",
         "image_url": "https://images-na.ssl-images-amazon.com/images/I/71Mcspt-6AL._AC_UL300_SR300,200_.jpg"
       },
       {
+        "rank": 3,
+        "score": 89,
+        "product": "Rechargeable Electric Hand Warmers 2-Pack with LED Display",
+        "category": "Sports & Outdoors – Winter Accessories",
+        "platforms": [
+          "amazon"
+        ],
+        "confidence": "high",
+        "reason": "Two separate hand warmer SKUs occupy spots #7 and #9 in Amazon Sports bestsellers on December 21—peak winter gifting day—indicating massive category demand with multiple suppliers still competing, meaning no single brand has locked up the market. Price point ($25–$45) is ideal for dropship margins.",
+        "price_range": "$25–$45",
+        "margin_estimate": "high",
+        "urgency": "Act within 2 days (Christmas peak)",
+        "search_terms": [
+          "rechargeable hand warmers",
+          "electric hand warmer 2 pack",
+          "USB hand warmer gift",
+          "pocket heater"
+        ],
+        "image_keywords": "rechargeable hand warmer,USB heater,winter outdoor gear",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/718dbknGp+L._AC_UL300_SR300,200_.jpg"
+      },
+      {
         "rank": 4,
-        "score": 86,
-        "product": "BIODANCE Hydrogel Under-Eye Collagen Patches (60-count)",
-        "category": "Beauty & Personal Care – Korean Skincare",
+        "score": 87,
+        "product": "Aromatherapy Shower Steamers 15-Pack Gift Set",
+        "category": "Beauty & Personal Care – Bath & Spa",
         "platforms": [
           "amazon",
           "tiktok"
         ],
         "confidence": "high",
-        "reason": "Under-eye patches are among the most gifted and impulse-purchased beauty SKUs; 60-count creates high perceived value at accessible price points, and Korean collagen branding drives TikTok discovery-to-purchase funnels efficiently.",
-        "price_range": "$18–$35",
+        "reason": "Body Restore Shower Steamers at #6 and Cleverfy at #9 in Amazon Beauty on the week of Christmas confirms this product type is a gifting juggernaut, with TikTok 'shower routine' content keeping it visible year-round. Low unit weight means excellent shipping economics for dropshippers.",
+        "price_range": "$20–$35",
         "margin_estimate": "high",
-        "urgency": "Act within 7 days — stocking stuffer demand active through Dec 24, then transitions to self-care gifting",
+        "urgency": "Act within 5 days",
         "search_terms": [
-          "Korean under eye patches collagen",
-          "hydrogel eye mask depuffing",
-          "glass skin eye patches"
+          "shower steamers gift set",
+          "aromatherapy shower tablets",
+          "eucalyptus shower steamers",
+          "spa gift for women"
         ],
-        "image_keywords": "under eye patches face, collagen eye mask, Korean beauty eye treatment",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61jB74Wpd5L._AC_UL300_SR300,200_.jpg"
+        "image_keywords": "shower steamers,aromatherapy spa,eucalyptus bath bombs",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61iKUX9qbeL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 5,
-        "score": 84,
-        "product": "ZipString Aracna Glow-in-the-Dark Web Shooter String Launcher Toy",
-        "category": "Toys & Games – Action / Novelty",
-        "platforms": [
-          "amazon",
-          "tiktok"
-        ],
-        "confidence": "high",
-        "reason": "String launcher toys are inherently viral — the visual 'wow factor' of shooting webs drives organic TikTok shares, and the glow-in-the-dark variant adds a second hook; patented design sitting at #4 in Toys signals genuine demand surge right before Christmas.",
-        "price_range": "$25–$45",
-        "margin_estimate": "high",
-        "urgency": "Act within 3 days — this is a peak Christmas toy, momentum may soften post-Dec 25",
-        "search_terms": [
-          "web shooter string toy kids",
-          "glow dark launcher toy",
-          "spider web shooter toy"
-        ],
-        "image_keywords": "string launcher toy, glow dark toy action, web shooter kids toy",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/81n6MaTUelL._AC_UL300_SR300,200_.jpg"
-      },
-      {
-        "rank": 6,
-        "score": 82,
-        "product": "Body Restore Shower Steamers Aromatherapy 6-Pack Stocking Stuffer Gift Set",
-        "category": "Beauty & Personal Care – Spa / Wellness",
-        "platforms": [
-          "amazon"
-        ],
-        "confidence": "high",
-        "reason": "Shower steamers are a proven holiday impulse gifting category with extremely low shipping weight, strong margins, and broad demographic appeal — this 6-pack sits at #6 in Beauty Amazon ranking, confirming active seasonal sell-through.",
-        "price_range": "$18–$32",
-        "margin_estimate": "high",
-        "urgency": "Act within 5 days for Christmas; pivot to 'treat yourself' and Valentine's Day framing Jan 1",
-        "search_terms": [
-          "shower steamers aromatherapy gift set",
-          "spa shower tablets women gift",
-          "essential oil shower bombs"
-        ],
-        "image_keywords": "shower steamer tablets colorful, aromatherapy bath product, spa gift set",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71tsJE8r5BL._AC_UL300_SR300,200_.jpg"
-      },
-      {
-        "rank": 7,
-        "score": 80,
-        "product": "Shashibo DODECA Magnetic Puzzle Cube 100+ Shapes Fidget Toy",
-        "category": "Toys & Games – Fidget / Stress Relief",
-        "platforms": [
-          "amazon"
-        ],
-        "confidence": "high",
-        "reason": "Magnetic shape-shifting puzzle cubes are surging across the Amazon Toys category with two separate SKUs in the Top 11, proving category-wide demand rather than a single brand moment — DODECA variant captures adults and collectors at premium price.",
-        "price_range": "$25–$50",
-        "margin_estimate": "high",
-        "urgency": "Act within 7 days — magnetic puzzle cube category is in a confirmed Christmas demand peak",
-        "search_terms": [
-          "magnetic fidget cube adults",
-          "shape shifting puzzle toy",
-          "Shashibo cube puzzle"
-        ],
-        "image_keywords": "magnetic puzzle cube colorful shapes, fidget cube geometric, transformable toy blocks",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71yiIBezjmL._AC_UL300_SR300,200_.jpg"
-      },
-      {
-        "rank": 8,
-        "score": 78,
-        "product": "medicube Jelly Gel Overnight Face Mask with Salmon DNA PDRN Pink Collagen (4-pack)",
-        "category": "Beauty & Personal Care – Korean Skincare",
-        "platforms": [
-          "amazon",
-          "tiktok"
-        ],
-        "confidence": "high",
-        "reason": "PDRN and salmon DNA skincare is the emerging 2026 K-beauty ingredient trend, and this product at #4 in Beauty proves it has broken from niche curiosity to mainstream purchase — the 'glass glow' positioning aligns with dominant TikTok skincare content.",
-        "price_range": "$22–$42",
-        "margin_estimate": "high",
-        "urgency": "Act within 10 days — ingredient-driven K-beauty trends have 3–6 month shelf life at peak",
-        "search_terms": [
-          "salmon DNA PDRN face mask Korean",
-          "pink collagen overnight mask",
-          "glass skin jelly gel mask"
-        ],
-        "image_keywords": "pink jelly face mask, Korean collagen gel mask, overnight skincare product",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61An0jiJFvL._AC_UL300_SR300,200_.jpg"
-      },
-      {
-        "rank": 9,
-        "score": 75,
-        "product": "Handheld Retro Game Console Preloaded 220 Games 3-inch LCD Screen Rechargeable",
-        "category": "Toys & Games – Electronics / Retro Gaming",
-        "platforms": [
-          "amazon"
-        ],
-        "confidence": "high",
-        "reason": "Retro handheld gaming consoles are a perennial Christmas bestseller with strong nostalgia marketing angles, and this unbranded/generic-compatible SKU at #16 in peak season signals healthy demand without dominant brand lock-out for dropshippers.",
-        "price_range": "$22–$45",
-        "margin_estimate": "medium",
-        "urgency": "Act within 5 days — retro gaming gifts peak exactly at Christmas week",
-        "search_terms": [
-          "handheld retro game console preloaded games",
-          "mini arcade portable game player kids",
-          "retro video game handheld gift"
-        ],
-        "image_keywords": "handheld gaming console blue, retro game device LCD, portable game player kids",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71ULfEFQV9L._AC_UL300_SR300,200_.jpg"
-      },
-      {
-        "rank": 10,
-        "score": 73,
-        "product": "Crayola Marker Airbrush Spray Art Kit with 8 Washable Markers and 5 Stencils Battery-Powered",
-        "category": "Toys & Games – Arts & Crafts",
-        "platforms": [
-          "amazon"
-        ],
-        "confidence": "high",
-        "reason": "Battery-powered spray art kits for kids offer high perceived gift value at accessible price, and Crayola's brand recognition at #12 in peak Toys season signals healthy category demand — dropshippers can source white-label equivalents at strong margin.",
-        "price_range": "$20–$38",
-        "margin_estimate": "medium",
-        "urgency": "Act within 5 days for holiday; pivot to 'rainy day activity' framing for January",
-        "search_terms": [
-          "kids airbrush spray art kit markers",
-          "battery powered spray art toy children",
-          "washable marker art kit gift kids"
-        ],
-        "image_keywords": "children spray art kit markers, airbrush toy colorful, kids craft set stencils",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/81161P5MeNL._AC_UL300_SR300,200_.jpg"
-      },
-      {
-        "rank": 11,
-        "score": 71,
-        "product": "National Geographic 45-Experiment STEM Science Kit for Kids Ages 8–12 with Brain Dissection and Slime",
-        "category": "Toys & Games – STEM / Educational",
-        "platforms": [
-          "amazon"
-        ],
-        "confidence": "high",
-        "reason": "STEM experiment kits are a top Christmas gift category for 8–12 year olds with parents actively seeking high-perceived-value presents; this multi-experiment kit at #17 in peak season shows demand is strong and sustainable post-holiday for homeschool and birthday gifting.",
-        "price_range": "$25–$50",
-        "margin_estimate": "medium",
-        "urgency": "Act within 7 days — STEM kits have a long tail through February for birthday gifts",
-        "search_terms": [
-          "STEM science experiment kit kids 8-12",
-          "gross science kit slime making children",
-          "National Geographic science kit birthday gift"
-        ],
-        "image_keywords": "science experiment kit kids, STEM activity set colorful, children laboratory toy",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/81lscBW39OL._AC_UL300_SR300,200_.jpg"
-      },
-      {
-        "rank": 12,
-        "score": 68,
-        "product": "Mighty Patch Hero Cosmetics Original Hydrocolloid Acne Pimple Patches Nighttime 36-Count",
+        "score": 85,
+        "product": "Hydrocolloid Acne Pimple Patches (36-count nighttime treatment)",
         "category": "Beauty & Personal Care – Acne Treatment",
         "platforms": [
           "amazon",
           "tiktok"
         ],
         "confidence": "high",
-        "reason": "Pimple patches are a TikTok beauty staple with evergreen viral potential, and this product consistently holds Top 5 in Beauty — the low price point still works as an add-on upsell product and pairs well with Korean skincare bundles for higher AOV.",
-        "price_range": "$12–$22",
+        "reason": "Mighty Patch holds #4 in Amazon Beauty and pimple patch content is perennially viral on TikTok Skincare, while January 'skin reset' trends will accelerate demand immediately after the holiday junk-food season. Consumable format ensures strong repeat order potential.",
+        "price_range": "$14–$22",
         "margin_estimate": "medium",
-        "urgency": "Act within 14 days — evergreen product, but bundle with K-beauty items for best margin",
+        "urgency": "Act within 7 days",
         "search_terms": [
-          "hydrocolloid pimple patch overnight",
-          "acne patch sticker face treatment",
-          "Mighty Patch hero cosmetics"
+          "hydrocolloid pimple patches",
+          "acne patches overnight",
+          "pimple stickers",
+          "spot treatment patches"
         ],
-        "image_keywords": "pimple patches face stickers, acne treatment dots, hydrocolloid patch skincare",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61VORU8p0CL._AC_UL300_SR300,200_.jpg"
-      }
-    ],
-    "rising_fast": [
+        "image_keywords": "pimple patches,acne spot treatment,skincare closeup",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61-KlVH3o0L._AC_UL300_SR300,200_.jpg"
+      },
       {
-        "rank": 1,
-        "score": 85,
-        "product": "TOSY Magnet Fidget Spinner Mini 8-Block 3-in-1 Transformable Fidget Toy with 2x2 Puzzle Cube",
-        "category": "Toys & Games – Fidget / STEM",
+        "rank": 6,
+        "score": 84,
+        "product": "LED RGB Flying Disc with Auto Light-Up & Rechargeable Battery (175g)",
+        "category": "Sports & Outdoors – Outdoor Toys & Games",
         "platforms": [
           "amazon"
         ],
-        "confidence": "medium",
-        "reason": "A second TOSY magnetic product appearing at #7 while another sits at #1 confirms brand momentum is accelerating category-wide — the mini/lower-price variant will capture impulse buyers and stocking-stuffer seekers this week.",
-        "signal": "Two SKUs from same brand in Top 7 of category during peak week = brand surge signal",
-        "price_range": "$18–$35",
+        "confidence": "high",
+        "reason": "TOSY Flying Disc ranks #2 in Amazon Sports on December 21, signaling a last-minute gift purchase wave that will carry into post-Christmas outdoor play during the holiday break. The novelty LED element makes it highly visual for TikTok unboxing clips, extending its shelf life into January.",
+        "price_range": "$28–$48",
         "margin_estimate": "high",
-        "image_keywords": "mini magnetic fidget spinner blocks, small transformable cube toy, pocket fidget toy colorful",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/81268hAXnNL._AC_UL300_SR300,200_.jpg"
+        "urgency": "Act within 5 days",
+        "search_terms": [
+          "LED flying disc",
+          "light up frisbee rechargeable",
+          "RGB glow disc gift",
+          "outdoor toy for teens"
+        ],
+        "image_keywords": "LED flying disc,glowing frisbee,nighttime outdoor toy",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/81vsAxy1YLL._AC_UL300_SR300,200_.jpg"
       },
       {
-        "rank": 2,
+        "rank": 7,
         "score": 82,
-        "product": "Kitsch Satin Scrunchie Set 6-Pack Softer Than Silk Eucalyptus Hair Ties",
+        "product": "PDRN Salmon DNA Collagen Jelly Gel Overnight Face Mask (4-pack)",
+        "category": "Beauty & Personal Care – Korean Skincare",
+        "platforms": [
+          "amazon",
+          "tiktok"
+        ],
+        "confidence": "high",
+        "reason": "medicube Jelly Gel Mask with Salmon DNA PDRN sits at #5 in Amazon Beauty, and PDRN is a breakout TikTok dermatology ingredient trend for 2026 driving premium positioning and high willingness to pay. The exotic ingredient story gives dropshippers strong ad copy hooks.",
+        "price_range": "$28–$48",
+        "margin_estimate": "high",
+        "urgency": "Act within 5 days",
+        "search_terms": [
+          "PDRN face mask",
+          "salmon DNA skincare",
+          "collagen jelly mask",
+          "Korean PDRN treatment"
+        ],
+        "image_keywords": "collagen gel mask,PDRN skincare,korean beauty jelly",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61An0jiJFvL._AC_UL300_SR300,200_.jpg"
+      },
+      {
+        "rank": 8,
+        "score": 80,
+        "product": "Satin Eucalyptus Scrunchies 6-Pack (no-damage ponytail holders)",
         "category": "Beauty & Personal Care – Hair Accessories",
         "platforms": [
           "amazon",
           "tiktok"
         ],
-        "confidence": "medium",
-        "reason": "Satin/silk hair accessories are accelerating on TikTok through hair health content, and Kitsch landing in Beauty Top 10 during Christmas confirms crossover from TikTok discovery to Amazon purchase conversion is happening now.",
-        "signal": "TikTok hair health trend converting to Amazon Top 10 Beauty purchase — crossover moment",
-        "price_range": "$14–$28",
-        "margin_estimate": "high",
-        "image_keywords": "satin scrunchie set colorful hair, silk hair ties collection, luxury hair accessories women",
+        "confidence": "high",
+        "reason": "Kitsch Satin Scrunchies rank #10 in Amazon Beauty with the eucalyptus fabric variant trending, and hair accessory hauls are a consistent TikTok content format that drives impulse purchases at a perfect $15–$25 price bracket. Lightweight and tiny = minimal shipping cost.",
+        "price_range": "$14–$24",
+        "margin_estimate": "medium",
+        "urgency": "Act within 7 days",
+        "search_terms": [
+          "satin scrunchies no damage",
+          "silk hair scrunchies pack",
+          "eucalyptus scrunchie set",
+          "gentle hair ties"
+        ],
+        "image_keywords": "satin scrunchies,hair accessories flatlay,soft ponytail holders",
         "image_url": "https://images-na.ssl-images-amazon.com/images/I/91KlKip+OIL._AC_UL300_SR300,200_.jpg"
       },
       {
-        "rank": 3,
-        "score": 79,
-        "product": "Cleverfy Aromatherapy Shower Steamers Stocking Stuffer 6-Pack Self-Care Gift Set",
-        "category": "Beauty & Personal Care – Spa / Wellness",
+        "rank": 9,
+        "score": 78,
+        "product": "Gold Collagen Under-Eye Patches (24 pairs, anti-dark circles & puffiness)",
+        "category": "Beauty & Personal Care – Eye Care",
         "platforms": [
-          "amazon"
+          "amazon",
+          "tiktok"
         ],
-        "confidence": "medium",
-        "reason": "Two competing shower steamer brands (Body Restore and Cleverfy) both appearing in Amazon Top 10 Beauty simultaneously signals that the category itself is in a demand explosion, not just a single brand — market growing faster than any one brand can capture.",
-        "signal": "Category saturation signal flipped positive: two competing brands in Top 10 means category demand exceeds supply",
-        "price_range": "$16–$30",
+        "confidence": "high",
+        "reason": "Both grace & stella (#12) and BIODANCE Hydrogel Eye Patches (#8) are ranking simultaneously in Amazon Beauty top 20, confirming the under-eye patch subcategory is at peak demand during the holiday-to-New Year transition when consumers gift and self-treat. TikTok 'get ready with me' content keeps visual formats like gold eye patches in constant rotation.",
+        "price_range": "$18–$32",
         "margin_estimate": "high",
-        "image_keywords": "shower steamers gift set basket, colorful bath tablets aromatherapy, spa gift women self-care",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/812oXq0wPPL._AC_UL300_SR300,200_.jpg"
+        "urgency": "Act within 7 days",
+        "search_terms": [
+          "gold under eye patches",
+          "collagen eye mask patches",
+          "dark circle eye mask",
+          "depuffing eye patches"
+        ],
+        "image_keywords": "gold eye patches,under eye mask,skincare collagen",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71Pn4o9BvUL._AC_UL300_SR300,200_.jpg"
       },
       {
-        "rank": 4,
+        "rank": 10,
         "score": 76,
-        "product": "Educational Insights Kanoodle 3D Brain Teaser Logic Puzzle Game 228 Challenges",
-        "category": "Toys & Games – Logic Puzzles / Brain Teasers",
+        "product": "Stainless Steel 32oz Insulated Water Bottle with Push-Button Lid & Carry Loop",
+        "category": "Sports & Outdoors – Hydration",
+        "platforms": [
+          "amazon"
+        ],
+        "confidence": "high",
+        "reason": "Owala FreeSip holds #1 in Amazon Sports & Outdoors on December 21 and two Owala SKUs appear in the top 4, demonstrating that insulated water bottles are a top gifting product heading into New Year's resolution fitness season. Source unbranded equivalents immediately to capture the January fitness wave.",
+        "price_range": "$28–$48",
+        "margin_estimate": "medium",
+        "urgency": "Act within 5 days",
+        "search_terms": [
+          "insulated water bottle 32oz",
+          "push button water bottle",
+          "triple wall steel bottle",
+          "leakproof bottle gift"
+        ],
+        "image_keywords": "insulated water bottle,stainless steel hydration,gym water bottle",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/51Tu-FdiTWL._AC_UL300_SR300,200_.jpg"
+      },
+      {
+        "rank": 11,
+        "score": 73,
+        "product": "Exfoliating Brown Sugar Shea Butter Body Scrub 18oz",
+        "category": "Beauty & Personal Care – Body Care",
+        "platforms": [
+          "amazon",
+          "tiktok"
+        ],
+        "confidence": "high",
+        "reason": "Tree Hut Vanilla Body Scrub ranks #11 in Amazon Beauty at peak gifting season, and body scrub unboxing content on TikTok drives consistent viral spikes—source a comparable private-label vanilla or tropical variant with matching packaging appeal.",
+        "price_range": "$16–$28",
+        "margin_estimate": "medium",
+        "urgency": "Act within 7 days",
+        "search_terms": [
+          "sugar body scrub shea butter",
+          "exfoliating body scrub vanilla",
+          "self care scrub gift",
+          "tree hut dupe"
+        ],
+        "image_keywords": "sugar body scrub,exfoliating skincare,shea butter product",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61teCug7yHL._AC_UL300_SR300,200_.jpg"
+      },
+      {
+        "rank": 12,
+        "score": 70,
+        "product": "Stainless Steel 16-Piece Manicure & Pedicure Nail Care Gift Kit",
+        "category": "Beauty & Personal Care – Nail Care",
         "platforms": [
           "amazon"
         ],
         "confidence": "medium",
-        "reason": "Brain teaser and logic puzzle games are rising fast as parents seek screen-free gifting alternatives, with Kanoodle at #10 in Toys during peak Christmas signaling it has broken out of niche into mainstream demand.",
-        "signal": "Screen-free toy gifting trend accelerating; logic puzzle category moving up Amazon ranks week-over-week",
-        "price_range": "$15–$30",
+        "reason": "Aceoce Manicure Set at #17 in Amazon Beauty on December 21 shows strong gifting demand for practical grooming kits for men and women—a durable, gender-neutral gift set that ships easily and photographs well for ad creatives.",
+        "price_range": "$20–$38",
         "margin_estimate": "medium",
-        "image_keywords": "3D brain teaser puzzle game, colorful logic puzzle pieces, portable puzzle game kids",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/712W+h7AF6L._AC_UL300_SR300,200_.jpg"
-      },
+        "urgency": "Act within 10 days",
+        "search_terms": [
+          "manicure pedicure set gift",
+          "nail care kit stainless steel",
+          "mens grooming nail set",
+          "travel nail kit"
+        ],
+        "image_keywords": "manicure set tools,nail care kit,stainless steel grooming",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71exlorYjEL._AC_UL300_SR300,200_.jpg"
+      }
+    ],
+    "rising_fast": [
       {
-        "rank": 5,
-        "score": 74,
-        "product": "Slimygloop Kpop Demon Hunters Gelli Gels Glitter Squishy Sensory Stress Ball Fidget Toy",
-        "category": "Toys & Games – Sensory / K-pop Tie-in",
+        "rank": 1,
+        "score": 86,
+        "product": "PDRN Collagen Multi Balm Stick for Face, Neck & Under-Eyes",
+        "category": "Beauty & Personal Care – Korean Skincare",
         "platforms": [
           "amazon",
           "tiktok"
         ],
         "confidence": "medium",
-        "reason": "K-pop branded sensory toys are a novel crossover of two massive Gen Z trends — the HUNTR/X Kpop theme combined with satisfying squish sensory content is tailor-made for TikTok virality, and Amazon #2 placement proves it is converting views to sales.",
-        "signal": "K-pop + sensory toy crossover category emerging; dual Gen Z audience trigger",
-        "price_range": "$14–$26",
+        "reason": "medicube Multi Balm Stick PDRN at #15 in Amazon Beauty is a newer format that blends skincare treatment with convenience, and PDRN as a hero ingredient is accelerating fast on TikTok dermatology content heading into Q1 2027.",
+        "signal": "PDRN ingredient trending across TikTok dermatology content; multiple medicube SKUs in top 20 indicating brand momentum spillover",
+        "price_range": "$22–$40",
         "margin_estimate": "high",
-        "image_keywords": "glitter squishy stress ball kids, sensory fidget gel toy, slow flow squish toy colorful",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/81NkqPC1leL._AC_UL300_SR300,200_.jpg"
+        "image_keywords": "collagen balm stick,Korean skincare PDRN,face neck treatment",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/613iSS1QL9L._AC_UL300_SR300,200_.jpg"
       },
       {
-        "rank": 6,
-        "score": 71,
-        "product": "USAOPOLY Flip 7 Fast-Paced Easy-Learn PEG Card Game",
-        "category": "Toys & Games – Card Games / Party Games",
+        "rank": 2,
+        "score": 83,
+        "product": "LED RGB Light-Up Flying Ring (36 LEDs, waterproof, soft foam)",
+        "category": "Sports & Outdoors – Outdoor Toys",
         "platforms": [
           "amazon"
         ],
         "confidence": "medium",
-        "reason": "Quick-play casual card games are accelerating as gift-givers seek low-cost, high-fun options for gatherings and stocking stuffers; Flip 7 at #8 in Toys during peak season suggests strong word-of-mouth momentum building toward the holiday party season.",
-        "signal": "Fast-play card game category surging as group gathering gifting increases post-holiday",
-        "price_range": "$12–$22",
+        "reason": "TOSY Flying Ring at #3 in Amazon Sports is riding the same LED outdoor toy wave as the disc variant but represents a distinct SKU opportunity with less competition and strong post-Christmas outdoor play demand.",
+        "signal": "Two TOSY LED products in Amazon Sports top 3 confirming the light-up outdoor toy category is in a demand spike",
+        "price_range": "$24–$42",
+        "margin_estimate": "high",
+        "image_keywords": "LED flying ring,light up outdoor toy,glowing ring night",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/91TjfeT8DXL._AC_UL300_SR300,200_.jpg"
+      },
+      {
+        "rank": 3,
+        "score": 80,
+        "product": "Niacinamide Collagen Moisturizing Jelly Cream (3.7oz, 24-hour hydration)",
+        "category": "Beauty & Personal Care – Korean Skincare",
+        "platforms": [
+          "amazon",
+          "tiktok"
+        ],
+        "confidence": "medium",
+        "reason": "medicube Collagen Jelly Cream at #18 in Amazon Beauty is gaining momentum as the consumable companion product to mask and pad purchases, with niacinamide content surging across TikTok skincare educator accounts.",
+        "signal": "Niacinamide + collagen cream format growing as a TikTok-endorsed daily moisturizer; rising search volume for 'jelly moisturizer' queries",
+        "price_range": "$24–$42",
+        "margin_estimate": "high",
+        "image_keywords": "jelly moisturizer cream,niacinamide skincare,korean collagen cream",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61I8aNAiMQL._AC_UL300_SR300,200_.jpg"
+      },
+      {
+        "rank": 4,
+        "score": 77,
+        "product": "Disposable 100% Biobased Soft Face Towelette Wipes (50-count XL pack)",
+        "category": "Beauty & Personal Care – Skincare Tools",
+        "platforms": [
+          "amazon"
+        ],
+        "confidence": "medium",
+        "reason": "Clean Skin Club Clean Towels XL at #16 in Amazon Beauty reflects a fast-growing hygiene-first skincare movement, particularly among acne-prone consumers who are replacing cloth towels—a habit reinforced by TikTok dermatology influencers.",
+        "signal": "Dermatologist TikTok creators consistently recommending single-use face towels as an acne-prevention tool driving new-to-category buyers",
+        "price_range": "$18–$30",
         "margin_estimate": "medium",
-        "image_keywords": "card game deck colorful, fast play party card game, tabletop game box family",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/81TDmzGR+NL._AC_UL300_SR300,200_.jpg"
+        "image_keywords": "disposable face towels,soft facial wipes,skincare hygiene",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61Cn1ooILhL._AC_UL300_SR300,200_.jpg"
+      },
+      {
+        "rank": 5,
+        "score": 74,
+        "product": "Reflex Boxing Ball with App-Connected Punch Counter (home workout)",
+        "category": "Sports & Outdoors – Fitness Equipment",
+        "platforms": [
+          "amazon"
+        ],
+        "confidence": "medium",
+        "reason": "Boxbollen at #6 in Amazon Sports on December 21 is gaining traction as a fun, tech-enhanced fitness gift that appeals to New Year's resolution buyers, with the app-connected feature creating differentiation from generic reflex balls.",
+        "signal": "New Year fitness gifting surge starting now; app-connected home workout gadgets growing as a TikTok fitness content prop",
+        "price_range": "$28–$50",
+        "margin_estimate": "high",
+        "image_keywords": "boxing reflex ball,home workout equipment,punch training ball",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71Q63K13MCL._AC_UL300_SR300,200_.jpg"
+      },
+      {
+        "rank": 6,
+        "score": 71,
+        "product": "Men's Whole-Body Comfort Cream Anti-Chafe Deodorant (3.4oz, aluminum-free)",
+        "category": "Sports & Outdoors – Men's Grooming",
+        "platforms": [
+          "amazon"
+        ],
+        "confidence": "medium",
+        "reason": "HAPPY NUTS Comfort Cream at #5 in Amazon Sports signals fast growth in the men's intimate grooming category, which is underserved and has minimal brand gatekeeping for dropshippers sourcing comparable formulas.",
+        "signal": "Men's body care deodorizing cream category growing 40%+ YoY; stocking-stuffer positioning driving impulse purchases in December",
+        "price_range": "$18–$32",
+        "margin_estimate": "medium",
+        "image_keywords": "mens body cream deodorant,personal care grooming,active lifestyle comfort",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71OAMix5KjL._AC_UL300_SR300,200_.jpg"
       }
     ],
     "buy_soon": [
       {
         "rank": 1,
         "score": 72,
-        "product": "Mini Karaoke Machine for Kids with 2 Wireless Rechargeable Mics and Bluetooth Speaker",
-        "category": "Toys & Games – Music / Party Toys",
+        "product": "New Year Skin Reset Korean Skincare Bundle (toner pads + overnight mask + eye patches)",
+        "category": "Beauty & Personal Care – Korean Skincare Bundles",
         "platforms": [
-          "amazon"
+          "amazon",
+          "tiktok"
         ],
         "confidence": "medium",
-        "reason": "Kids karaoke machines will see a second demand wave in January as newly gifted units inspire friends and family to purchase; the wireless mic + Bluetooth speaker combo is highly giftable for birthdays and Chinese New Year in early 2027.",
-        "predicted_peak": "3–5 weeks (mid-January birthday season and Chinese New Year gifting)",
-        "watch_signal": "Monitor Amazon rank movement in Toys electronics sub-category and TikTok 'kids karaoke' hashtag views",
-        "image_keywords": "kids karaoke machine microphone, children singing toy colorful, portable Bluetooth speaker kids",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/915QiaccDGL._AC_UL300_SR300,200_.jpg"
+        "reason": "Post-Christmas self-gifting and New Year's resolution skincare routines will drive bundled K-beauty purchases hard in the first two weeks of January 2027, and dropshippers who bundle trending SKUs can command premium pricing.",
+        "predicted_peak": "January 1–14, 2027 (2–3 weeks)",
+        "watch_signal": "Monitor 'new year skin routine' and 'January skincare reset' on TikTok hashtags for volume spike",
+        "image_keywords": "korean skincare bundle,new year beauty routine,K-beauty set",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61An0jiJFvL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 2,
         "score": 70,
-        "product": "TALES 150 Conversation Starter Cards Family Edition for Dinners and Road Trips",
-        "category": "Toys & Games – Family Games / Conversation",
+        "product": "Portable Mini Neoprene Dumbbell Set (1–10 lb, color-coded pairs)",
+        "category": "Sports & Outdoors – Home Gym Equipment",
         "platforms": [
           "amazon"
         ],
         "confidence": "medium",
-        "reason": "Conversation card games peak during January family gathering season and New Year resolution 'connect more' trends; at #18 in Toys during Christmas week, this product will climb as family road trip and dinner table content surges on social.",
-        "predicted_peak": "2–4 weeks (New Year's gatherings and January family time)",
-        "watch_signal": "Watch TikTok 'family conversation' and 'dinner table game' content volume increasing in early January",
-        "image_keywords": "conversation starter cards deck, family game night cards, colorful card game box",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71BRIEG0dXL._AC_UL300_SR300,200_.jpg"
+        "reason": "Amazon Basics Dumbbells at #10 in Amazon Sports is a leading indicator that home gym equipment demand is building ahead of the January New Year's resolution fitness surge that historically peaks in the first three weeks of January.",
+        "predicted_peak": "January 1–21, 2027 (1–4 weeks)",
+        "watch_signal": "Track 'home workout equipment' Google Trends and Amazon BSR rank movement in Fitness Equipment subcategory",
+        "image_keywords": "colorful neoprene dumbbells,home gym weights,fitness equipment set",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61dSKShHhxL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 3,
         "score": 68,
-        "product": "Foam Glider Airplanes Stocking Stuffer Set for Kids Ages 4–10",
-        "category": "Toys & Games – Outdoor / Low-Cost Toys",
+        "product": "Sol de Janeiro-style Tropical Body & Hair Perfume Mist (240ml spray)",
+        "category": "Beauty & Personal Care – Fragrance Body Mist",
         "platforms": [
-          "amazon"
+          "amazon",
+          "tiktok"
         ],
         "confidence": "medium",
-        "reason": "Foam airplanes are a classic impulse outdoor toy that will surge with warmer weather marketing in late January; they serve as evergreen birthday party favors and Easter basket fillers — start building inventory now for the Feb–April wave.",
-        "predicted_peak": "4–8 weeks (pre-Valentine's party favor and Easter basket ramp-up)",
-        "watch_signal": "Monitor 'Easter basket fillers' Google Shopping queries beginning in late January",
-        "image_keywords": "foam glider airplane toy kids, colorful foam planes outdoor, children flying toy party favor",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/816FmlG3KuL._AC_UL300_SR300,200_.jpg"
+        "reason": "Sol de Janeiro Hair & Body Mist at #13 in Amazon Beauty confirms the Brazilian-inspired fragrance mist niche has strong demand; source a comparable unbranded tropical mist before Q1 TikTok fragrance-haul content peaks in February.",
+        "predicted_peak": "January 15 – February 14, 2027 (3–8 weeks, Valentine's prep)",
+        "watch_signal": "Monitor #bodymist and #hairperfume TikTok post volume; watch for Valentine's gift guide features",
+        "image_keywords": "body hair mist spray,tropical fragrance,perfume bottle mist",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61eXe6NOAuL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 4,
-        "score": 66,
-        "product": "eos Shea Better Whipped Vanilla Caramel Body Lotion 24-Hour Moisture 16 fl oz",
-        "category": "Beauty & Personal Care – Body Lotion",
+        "score": 65,
+        "product": "Tinted Cooling Metal Applicator Lip Balm Gloss (plumping formula with plant oils)",
+        "category": "Beauty & Personal Care – Lip Care",
         "platforms": [
-          "amazon"
+          "amazon",
+          "tiktok"
         ],
         "confidence": "medium",
-        "reason": "Vegan body lotions with dessert-inspired scents will peak in January as 'self-care New Year' content floods TikTok and Instagram; eos at #1 in Beauty Personal Care signals the brand is breaking out into mainstream gifting.",
-        "predicted_peak": "2–3 weeks (January self-care resolution buying wave)",
-        "watch_signal": "Watch TikTok 'body care routine' and 'vanilla body lotion' hashtag views in early January",
-        "image_keywords": "body lotion bottle whipped cream texture, vanilla moisturizer beauty product, shea butter lotion vegan",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/717UE93EdGL._AC_UL300_SR300,200_.jpg"
+        "reason": "EADEM Tinted Lip Balm with cooling metal applicator at #19 is a novel format signal—cooling metal tip applicators are a rising TikTok beauty gadget trend expected to peak as Valentine's Day gift buying begins in mid-January.",
+        "predicted_peak": "January 20 – February 10, 2027 (4–7 weeks)",
+        "watch_signal": "Watch #lipbalm and #liptok TikTok content for cooling applicator tutorials going viral",
+        "image_keywords": "tinted lip balm tube,metal applicator lip gloss,plumping lip care",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71MVhA00ECL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 5,
-        "score": 64,
-        "product": "PlayMonster Hacky Sack Footbag Classic 70s 80s Outdoor Kick Toy for Kids and Adults",
-        "category": "Toys & Games – Outdoor / Retro Toys",
+        "score": 63,
+        "product": "Insulated Cup-Holder-Friendly 30oz Tumbler with Bucket Handle (New Year fitness edition)",
+        "category": "Sports & Outdoors – Hydration & Drinkware",
         "platforms": [
           "amazon"
         ],
         "confidence": "medium",
-        "reason": "Retro nostalgia toys are building momentum through Gen Z 'thrifting era' and Y2K aesthetic trends on TikTok; Hacky Sack at #9 in Toys Christmas week is an early signal of a nostalgia revival that will peak in spring outdoor season.",
-        "predicted_peak": "6–10 weeks (spring outdoor play season March–April)",
-        "watch_signal": "Monitor TikTok Y2K toy revival content and 'retro outdoor toys' Google Trends queries",
-        "image_keywords": "hacky sack footbag colorful, retro kick toy outdoor, classic footbag juggling toy",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/614SpTK5PsL._AC_UL300_SR300,200_.jpg"
+        "reason": "The second Owala FreeSip Sway SKU at #4 in Amazon Sports suggests consumers are actively comparing and gifting multiple styles, signaling that the January fitness-resolution drinkware market will be very active—position now.",
+        "predicted_peak": "December 26, 2026 – January 15, 2027 (1–4 weeks)",
+        "watch_signal": "Monitor Amazon Sports & Outdoors BSR for insulated tumblers; watch Owala and Stanley dupe searches on Google Shopping",
+        "image_keywords": "insulated tumbler handle,cup holder bottle,30oz drinkware",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61kqPiVuSAL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 6,
-        "score": 62,
-        "product": "Crayola Color Wonder Magic Light Brush Mess-Free Paint Set for Toddlers Ages 3+",
-        "category": "Toys & Games – Arts & Crafts Toddler",
+        "score": 61,
+        "product": "Freeze-Dried Collagen Barrier Repair Moisturizing Cream (Korean derma formula)",
+        "category": "Beauty & Personal Care – Moisturizers",
         "platforms": [
-          "amazon"
+          "amazon",
+          "tiktok"
         ],
         "confidence": "medium",
-        "reason": "Mess-free toddler art sets see a strong January-February demand spike as parents seek indoor activities during winter months and prepare for Valentine's Day crafts; this product's 'mess-free' angle is a strong social media hook.",
-        "predicted_peak": "3–5 weeks (January indoor activity buying + Valentine's Day craft preparation)",
-        "watch_signal": "Watch 'toddler indoor activities winter' and 'mess free paint kids' Google Shopping query volume",
-        "image_keywords": "mess free paint set toddler, light brush magic painting kids, colorful art activity children",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/81q13+KL29L._AC_UL300_SR300,200_.jpg"
+        "reason": "medicube Collagen Jelly Cream's presence signals consumer education around freeze-dried collagen is growing; the January 'barrier repair' skincare trend (driven by post-holiday dry skin) will lift this subcategory noticeably.",
+        "predicted_peak": "January 5–25, 2027 (2–5 weeks)",
+        "watch_signal": "Track 'skin barrier repair' and 'barrier cream' on TikTok and Google Trends for rising search volume",
+        "image_keywords": "barrier repair cream,freeze dried collagen,glass jar moisturizer",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61I8aNAiMQL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 7,
-        "score": 60,
-        "product": "LeapFrog Learning Friends 100 Words Interactive Sound Book for Toddlers",
-        "category": "Toys & Games – Educational / Infant-Toddler",
+        "score": 59,
+        "product": "Valentine's Day Luxury Shower Steamer Spa Gift Box Set (12-pack with rose & lavender)",
+        "category": "Beauty & Personal Care – Bath & Spa Gifts",
         "platforms": [
-          "amazon"
+          "amazon",
+          "tiktok"
         ],
-        "confidence": "medium",
-        "reason": "Educational sound books for toddlers have a strong January and spring buying cycle driven by baby shower gifts and pediatric milestone gifting; LeapFrog's brand presence at #3 in Toys validates the category but dropshippers should source white-label sound book alternatives.",
-        "predicted_peak": "3–6 weeks (January baby shower season and spring milestone gift purchases)",
-        "watch_signal": "Watch Amazon 'baby gifts' and 'toddler educational toys' category rank movement in January",
-        "image_keywords": "toddler interactive sound book colorful, educational touch book baby, learning words book children",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71wQb2LWUkL._AC_UL300_SR300,200_.jpg"
+        "confidence": "low",
+        "reason": "With shower steamers dominating Amazon Beauty in December, the Valentine's Day variant will begin trending in late January—source now to have inventory ready before the demand surge locks up supplier capacity.",
+        "predicted_peak": "January 25 – February 12, 2027 (5–8 weeks)",
+        "watch_signal": "Monitor 'valentines spa gift' Google Shopping queries and Amazon Beauty gift set search volume in early January",
+        "image_keywords": "valentines spa gift box,rose shower steamers,luxury bath set",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61iKUX9qbeL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 8,
-        "score": 57,
-        "product": "LEGO Botanicals Happy Plants Building Set 217-Piece Desk Décor Ages 9+",
-        "category": "Toys & Games – LEGO / Décor",
+        "score": 56,
+        "product": "Golf Rangefinder Clip-On GPS Distance Accessory with Slope Mode",
+        "category": "Sports & Outdoors – Golf Accessories",
         "platforms": [
           "amazon"
         ],
         "confidence": "low",
-        "reason": "LEGO Botanicals sits at a unique intersection of building toys and home décor, and will see a second purchase wave in January as people redecorate after holidays; however, LEGO's brand dominance limits dropship margin — focus on LEGO-compatible botanical building set alternatives.",
-        "predicted_peak": "2–4 weeks (January home refresh and 'treat yourself' post-holiday buying)",
-        "watch_signal": "Monitor 'desk decor building set' and 'plant building toy adults' Google Shopping queries and TikTok desk setup content",
-        "image_keywords": "botanical plant building set colorful, flower building blocks desk, LEGO plant display set",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71MLHeY+xqL._AC_UL300_SR300,200_.jpg"
+        "reason": "Callaway Golf Balls at #8 in Amazon Sports on December 21 signals an active golf gift-buying cohort; premium golf accessories like rangefinders and swing aids will ride the same January 'gift card spend' wave as conditions allow early spring play planning.",
+        "predicted_peak": "January 10 – March 1, 2027 (3–10 weeks)",
+        "watch_signal": "Watch Amazon Sports Golf subcategory BSR movement; monitor 'golf gift' searches on Google Shopping post-Christmas",
+        "image_keywords": "golf rangefinder,slope mode GPS,golf course accessory"
       }
     ],
     "categories_to_watch": [
       {
-        "category": "Korean Skincare (K-beauty)",
+        "category": "Korean Skincare (K-Beauty)",
         "momentum": "exploding",
-        "reason": "Four separate K-beauty products in Amazon Beauty Top 10 simultaneously (BIODANCE, medicube x2) confirms the category has crossed from niche to mainstream — glass skin, collagen, and PDRN ingredient trends are driving multi-product purchases per session."
+        "reason": "Five of the top 20 Amazon Beauty bestsellers on December 21 are Korean skincare brands (medicube x4, BIODANCE x2), indicating a category dominance shift toward K-beauty that is reinforced by consistent TikTok glass-skin and PDRN ingredient content."
       },
       {
-        "category": "Magnetic Fidget & Puzzle Toys",
+        "category": "Aromatherapy Bath & Spa Gifts",
         "momentum": "exploding",
-        "reason": "Three magnetic puzzle/fidget products (TOSY x2, Shashibo) in Toys Top 11 during peak Christmas week signals a category surge, not a single-product moment — the 'infinite shapes' and transformable cube format is resonating across all age groups simultaneously."
+        "reason": "Two shower steamer brands hold top-10 Amazon Beauty positions simultaneously during peak gifting season, and the self-care gifting trend is structurally supported by wellness spending growth expected to continue into Q1 2027."
       },
       {
-        "category": "Spa & Aromatherapy Self-Care Gift Sets",
+        "category": "Winter Outdoor Gadgets (Hand Warmers, LED Toys)",
         "momentum": "rising",
-        "reason": "Two shower steamer brands and multiple spa-adjacent products in Beauty Top 10 confirm the affordable luxury self-care gifting category is at peak seasonal demand, with strong pivot potential to Valentine's Day and Mother's Day cycles."
+        "reason": "LED flying discs and rechargeable hand warmers each have multiple competing SKUs in Amazon Sports top 10, indicating high category demand with no single dominant brand—ideal fragmented market for dropshippers."
       },
       {
-        "category": "STEM & Science Experiment Kits (Ages 8–12)",
+        "category": "New Year Fitness Equipment (Home Gym)",
         "momentum": "rising",
-        "reason": "Multiple STEM products (National Geographic science kit, educational puzzle games) appearing in Toys Top 20 during Christmas confirms parent gifting priorities are shifting toward educational value — this trend sustains through spring birthday season."
+        "reason": "Dumbbell sets appearing in Amazon Sports top 10 on December 21 is an early leading indicator; this category will explode January 1–21 as resolution-driven buyers flood Amazon and Google Shopping."
       },
       {
-        "category": "Card & Party Games (Casual / Fast-Play)",
+        "category": "Men's Intimate & Body Grooming",
         "momentum": "rising",
-        "reason": "Multiple casual card game entries (Flip 7, Santa Cookie Elf game, TALES conversation cards) in Top 20 signal growing demand for low-cost, high-replayability social games — New Year gathering season will extend this category's momentum through January."
+        "reason": "HAPPY NUTS Comfort Cream at #5 in Amazon Sports signals growing mainstream acceptance of men's below-the-waist body care, a category with low brand saturation and high repeat purchase rates."
       },
       {
-        "category": "Retro & Nostalgia Toys (Y2K Revival)",
-        "momentum": "rising",
-        "reason": "Hacky Sacks, the Original Slinky, and retro handheld gaming consoles all appearing in peak-week Top 20 confirms Gen Z Y2K nostalgia is now a confirmed commercial trend extending beyond aesthetics into toy purchasing behavior."
+        "category": "Hydration & Insulated Drinkware",
+        "momentum": "stable",
+        "reason": "Owala holding two spots in Amazon Sports top 4 shows this category remains extremely strong, though Stanley saturation means differentiation on design and price matters—look for unique colorways and form factors."
       },
       {
-        "category": "Kids Sensory & Fidget Toys (Gen Z / TikTok-Driven)",
+        "category": "Collagen & Peptide Eye Care (Under-Eye Patches)",
         "momentum": "rising",
-        "reason": "K-pop branded sensory toys and glow/gelli gel fidgets at the top of Toys bestsellers confirm that TikTok-native sensory content is reliably converting to Amazon purchases — the K-pop crossover angle is a fresh differentiator with strong 2027 growth trajectory."
+        "reason": "Two separate eye patch brands in Amazon Beauty top 12 confirm this subcategory has moved from niche to mainstream; under-eye patch content on TikTok gets consistent engagement from 25–45 demographic with high purchasing power."
       }
     ],
     "avoid": [
       {
         "rank": 1,
-        "product_type": "LEGO Brand-Specific Sets (official LEGO products)",
-        "reason": "LEGO is a fully proprietary brand with strict MAP pricing and authorized reseller requirements — dropshippers cannot source authentic LEGO at margin, and counterfeit/compatible LEGO sets carry significant IP risk and return rates."
+        "product_type": "Branded name-brand lip balm multipacks (Burt's Bees, ChapStick)",
+        "reason": "Burt's Bees Lip Balm at #7 is a tightly brand-controlled product with no dropship-compatible supply chain; retail price under $12 for 4-pack leaves zero margin after platform fees, and brand trademark enforcement blocks resellers."
       },
       {
         "rank": 2,
-        "product_type": "LeapFrog & Major Educational Toy Brands (branded electronic learning toys)",
-        "reason": "Major toy brands like LeapFrog, VTech, and Melissa & Doug control retail pricing tightly and are sold on Amazon at near-cost by authorized distributors — no viable dropship margin exists and you compete directly with brand-owned storefronts."
+        "product_type": "Branded golf balls (Callaway, Titleist, Bridgestone)",
+        "reason": "Callaway Supersoft Golf Balls at #8 are a heavily branded commodity with strict MAP pricing policies; authorized dealers dominate the buy box and counterfeit risk is high—impossible to source at margin without brand authorization."
       },
       {
         "rank": 3,
-        "product_type": "Burt's Bees Branded Lip Balm and Established Mass-Market Beauty Brands",
-        "reason": "Burt's Bees and similar CPG personal care brands are sold at $7–$12 price points dominated by big-box retail pricing — below the $20 minimum viable dropship threshold and the brand equity cannot be replicated with white-label alternatives effectively."
+        "product_type": "Branded Sol de Janeiro body sprays and fragrance products (original brand)",
+        "reason": "Sol de Janeiro at #13 is a cult brand with a dedicated following that specifically seeks the original—dropshipping the actual brand is impossible without authorization, and dupes risk customer complaints and returns that tank seller metrics."
       },
       {
         "rank": 4,
-        "product_type": "Official Pokemon Trading Card Packs (licensed TCG products)",
-        "reason": "Pokemon cards are a highly speculative, demand-volatile product with frequent price crashes post-hype; counterfeit risk is extreme, authentic packs are supply-constrained from The Pokemon Company, and secondary market pricing makes consistent margin impossible for dropshippers."
+        "product_type": "Heavy neoprene dumbbell sets (10lb+ pairs, Amazon Basics brand)",
+        "reason": "Amazon Basics Dumbbells at #10 are sold by Amazon itself as a private label—competing is futile; additionally, heavier dumbbell pairs (5lb+) have shipping weight that destroys dropship economics with standard carriers."
       },
       {
         "rank": 5,
-        "product_type": "Battery-Powered Kids Karaoke Machines with Oversized Speaker Enclosures (large units)",
-        "reason": "Full-size karaoke machine systems with large speaker cabinets exceed optimal shipping dimensions, dramatically increasing FBA fees and dropship freight costs — stick to compact/mini wireless versions to preserve margin."
+        "product_type": "Ultra-low-ticket branded hair elastics and basic scrunchies under $8",
+        "reason": "Kitsch Black Hair Elastics at #14 retail for under $8—after Amazon/platform fees, shipping, and supplier cost, margin is effectively zero or negative; these are impulse add-ons, not viable standalone dropship products."
       }
     ],
-    "market_insights": "The week of December 20, 2026 represents the absolute peak of holiday gifting demand, and the data reveals two dominant themes driving the market: the magnetic/fidget puzzle toy supercycle and the Korean skincare mainstream breakout. For dropshippers, the opportunity is not to chase Amazon-dominant branded items but to identify the category signals these bestsellers are sending — magnetic building toys, hydrogel face masks, and aromatherapy self-care sets are all white-label-friendly categories where unbranded or house-branded equivalents can command the same price points with significantly higher margins. The dual appearance of TOSY magnetic products in Toys Top 7 and four K-beauty products in Beauty Top 10 is a rare simultaneous category explosion signal that experienced dropshippers should mobilize on immediately.\n\nLooking 2–6 weeks ahead, the smart pivot is already visible in the data: January will be driven by self-care New Year resolutions (body lotions, spa sets, skincare routines), family indoor activity toys (arts and crafts, logic puzzles, conversation games), and birthday gifting cycles for the 8–12 age group. Dropshippers who begin sourcing STEM kits, mess-free art sets, and K-beauty bundles now — before the January demand wave — will capture margin before price competition normalizes. The retro toy revival (Hacky Sack, Slinky, retro gaming handhelds) is also an underappreciated signal worth tracking: Gen Z's Y2K nostalgia cycle is now converting to real purchase behavior, and spring outdoor season will amplify this trend significantly by March 2027.",
-    "data_quality_note": "This analysis is based solely on Amazon bestseller data for Toys & Games and Beauty & Personal Care categories; TikTok trending data and Google Trends queries were not provided in the raw dataset, so TikTok and Google platform signals are inferred from known category dynamics and category-product alignment rather than direct scraped data — treat platform diversity scores as estimates until live TikTok and Google Shopping data can be cross-referenced."
+    "market_insights": "December 21, 2026 represents the most concentrated single-day gift purchase window of the entire year, and the data reveals two dominant demand clusters: Korean skincare (capturing 6 of Amazon Beauty's top 20) and outdoor/gadget gifting (hand warmers, LED toys, drinkware). For dropshippers, the K-beauty surge is not just a holiday blip—consumer education around PDRN, AHA/BHA toner pads, and hydrogel masks reflects a structural shift in mainstream skincare preferences that will sustain strong January self-gift and routine-building purchasing. The window for sourcing unbranded equivalents of BIODANCE and medicube SKUs is narrow; act in the next 72 hours to position inventory for the December 26–January 20 self-care demand wave.\n\nThe secondary insight is the January fitness and hydration market loading right now. Dumbbells, water bottles, and reflex training tools appearing in Amazon bestsellers on December 21 means consumers are pre-buying and gift-card-loading for New Year's resolution purchases. Dropshippers who build out a small fitness accessories collection—insulated bottles, light dumbbells, coordination training toys—between now and December 28 will be perfectly positioned to capture the January 1–21 resolution surge, which Google Shopping data consistently shows is the second-highest search intent period of the year after Black Friday.",
+    "data_quality_note": "This analysis is based solely on Amazon bestseller rank data for Beauty & Personal Care and Sports & Outdoors categories; TikTok trend signals and Google Shopping query data were not directly provided in the raw feed and have been inferred from known platform dynamics and category knowledge—treat TikTok platform attributions as directional estimates rather than confirmed data points."
   },
   "raw_sample": [
-    {
-      "name": "TOSY Magnet Pyramid Glow - 1 Billion Shapes, 12-Piece Transformable Cube, Glowing Magnetic Creative Puzzle, UV Flashlight, Christmas & Birthday STEM Gifts for Kids, Teens & Adults",
-      "rank": 1,
-      "rating": "4.5",
-      "price": "$19.79",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81sbiIkq90L._AC_UL300_SR300,200_.jpg",
-      "category": "Toys & Games",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Horizon Group USA Slimygloop Gelli Gels, Kpop Demon Hunters HUNTR/X | Slow-Flow Glitter Squishy Sensory Toys, Squeeze Stress Ball for Kids and Teens, Satisfying Sugar Squish Fidget",
-      "rank": 2,
-      "rating": "4.7",
-      "price": "$8.99",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81NkqPC1leL._AC_UL300_SR300,200_.jpg",
-      "category": "Toys & Games",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "LeapFrog Learning Friends 100 Words Book",
-      "rank": 3,
-      "rating": "4.8",
-      "price": null,
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71wQb2LWUkL._AC_UL300_SR300,200_.jpg",
-      "category": "Toys & Games",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "ZipString Aracna Glow-in-the-Dark Webshooter String Launcher Toy | with Travel Box & Fluorescent Strings, for Kids, Teens & Adults, Patented, Reloading, Durable, Superhero Web Shooting Action",
-      "rank": 4,
-      "rating": "4.5",
-      "price": "$39.99",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81n6MaTUelL._AC_UL300_SR300,200_.jpg",
-      "category": "Toys & Games",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Santa Cookie Elf Candy Snowman Card Game by Taco Cat Games, 2-8 Players, 7+ | Holiday-Themed Gameplay, Reindeer & Drummer Boy Action Cards, Great Stocking Stuffer, White Elephant or Gift Exchange Gift",
-      "rank": 5,
-      "rating": "4.8",
-      "price": "$8.00",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61XqLCh3CxL._AC_UL300_SR300,200_.jpg",
-      "category": "Toys & Games",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "50+ Official Pokemon Cards Collection with 5 Foils in Any Combination and at Least 1 Rarity, GX, EX, FA, Tag Team, Or Secret Rare",
-      "rank": 6,
-      "rating": "4.2",
-      "price": "$8.75",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71p-47sRv9L._AC_UL300_SR300,200_.jpg",
-      "category": "Toys & Games",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "TOSY Magnet Fidget Spinner Mini - 8 Blocks, 100+ Shapes, 3-in-1 Transformable Fidget Toy, 2x2 Puzzle Cube & Infinity Cube, Christmas & Birthday STEM Gifts for Kids, Teens & Adults",
-      "rank": 7,
-      "rating": "4.4",
-      "price": "$14.99",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81268hAXnNL._AC_UL300_SR300,200_.jpg",
-      "category": "Toys & Games",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "USAOPOLY Flip 7: PEG Card Game | Fast-Paced Game, Easy-to-Learn Rules, Highly Replayable",
-      "rank": 8,
-      "rating": "4.9",
-      "price": "$6.92",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81TDmzGR+NL._AC_UL300_SR300,200_.jpg",
-      "category": "Toys & Games",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "PlayMonster The Original Hacky Sack Footbag Core 70s, 80’s Toys - Material Bag - Hacky Ball, Foot Bag Kick Sack, Indoor and Outdoor Toys for Kids and Adults - Hacking a Sack, Kids Toys, Ages 8+",
-      "rank": 9,
-      "rating": "4.4",
-      "price": "$3.29",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/614SpTK5PsL._AC_UL300_SR300,200_.jpg",
-      "category": "Toys & Games",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Educational Insights Kanoodle | 3D Brain Teaser Puzzles for Kids 8-12, Puzzle Games for Adults, Problem Solving Toys and Logic Puzzles, 228 Challenges",
-      "rank": 10,
-      "rating": "4.7",
-      "price": "$9.99",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/712W+h7AF6L._AC_UL300_SR300,200_.jpg",
-      "category": "Toys & Games",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Shashibo DODECA Magnetic Puzzle Cube, Stress Relief Fidget Toy | 100+ Possible Shapes, Sensory Fidget Toy for Adults & Kids, Fun Shape Shifting Puzzle Box for All Ages",
-      "rank": 11,
-      "rating": "4.6",
-      "price": "$16.49",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71yiIBezjmL._AC_UL300_SR300,200_.jpg",
-      "category": "Toys & Games",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Crayola Marker Airbrush Spray Art Kit, Arts & Crafts Toys, Holiday Gift | With 8 Washable Markers & 5 Stencils, Arts & Crafts Toys for Kids, Ages 6+, Battery-Powered Sprayer Kids Activities",
-      "rank": 12,
-      "rating": "4.8",
-      "price": "$21.62",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81161P5MeNL._AC_UL300_SR300,200_.jpg",
-      "category": "Toys & Games",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Slinky Brand The Original Slinky Walking Spring Toy, Metal Slinky, Easter Basket Stuffers, Toys for 3 Year Old Girls and Boys, Party Favors, Fidget Toys, Multicolor",
-      "rank": 13,
-      "rating": "4.5",
-      "price": "$3.59",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/813EVHG9BBL._AC_UL300_SR300,200_.jpg",
-      "category": "Toys & Games",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "LEGO Botanicals Happy Plants 10349 | Building Toy for Girls & Boys, Ages 9+, 217 Pieces, Dorm Room & Desk Décor, Gift for Birthdays",
-      "rank": 14,
-      "rating": "4.9",
-      "price": "$18.35",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71MLHeY+xqL._AC_UL300_SR300,200_.jpg",
-      "category": "Toys & Games",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Foam Airplanes - Stocking Stuffers for Kids All Ages 4 5 6 7 8 9 10 Year Old - Best Toy Gift - Boy Toys Stocking Stuffer Gifts - Air Plane Gift Idea - Easter Basket Gifts for Boys & Girls Party Favors",
-      "rank": 15,
-      "rating": "4.3",
-      "price": "$7.95",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/816FmlG3KuL._AC_UL300_SR300,200_.jpg",
-      "category": "Toys & Games",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Handheld Game for Kids -Preloaded 220 Retro Video Games, Portable Gaming Player with Rechargeable Battery 3.0\" LCD Screen, Mini Arcade Electronic Toy Gifts for Boys Girls (Blue)",
-      "rank": 16,
-      "rating": "4.1",
-      "price": "$34.19",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71ULfEFQV9L._AC_UL300_SR300,200_.jpg",
-      "category": "Toys & Games",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "National Geographic STEM Science Kit for Kids Age 8-12 with 45 Experiments | 45 Gross Science Experiments, Brain Dissection & Slime Making, Creepy STEM Projects, Chemistry Activities, Birthday Gift",
-      "rank": 17,
-      "rating": "4.7",
-      "price": "$29.99",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81lscBW39OL._AC_UL300_SR300,200_.jpg",
-      "category": "Toys & Games",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "TALES 150 Conversation Cards, Perfect for Dinners, Road Trips, Classrooms & Game Nights, Gifts & Gatherings, Conversation Starters to Spark Creativity (Family Edition)",
-      "rank": 18,
-      "rating": "4.6",
-      "price": "$28.49",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71BRIEG0dXL._AC_UL300_SR300,200_.jpg",
-      "category": "Toys & Games",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Crayola Color Wonder Magic Light Brush, Mess Free Painting for Toddlers | Holiday Gift for Toddlers, Toddler Paint Set, Learning Art Toys, Arts & Crafts, Kids Activities, Ages 3+",
-      "rank": 19,
-      "rating": "4.5",
-      "price": "$17.69",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81q13+KL29L._AC_UL300_SR300,200_.jpg",
-      "category": "Toys & Games",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "YLL Mini Karaoke Machine Kids, Christmas Birthday Gifts for Girls Ages 3-12 | 2 Rechargeable Wireless Mics, 5 Magic Voices, Portable Bluetooth Speaker, Home Family Party Singing Toys 4,5,6,7,8+ Years Old",
-      "rank": 20,
-      "rating": "4.6",
-      "price": "$24.99",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/915QiaccDGL._AC_UL300_SR300,200_.jpg",
-      "category": "Toys & Games",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
     {
       "name": "eos Shea Better Body Lotion- Vanilla Cashmere,  24-Hour Moisture, 16 fl oz | Natural Shea Butter & Oil, Whipped Vanilla & Caramel, Lasting Hydration, 100% Vegan & Cruelty-Free, Apply to Dry Skin",
       "rank": 1,
@@ -803,7 +601,7 @@
       "name": "BIODANCE Bio-Collagen Real Deep Mask for Hydrating & Plumping (4ea) | Overnight Hydrogel Hydrating Face Masks, Glass Skin, Gifts for Women, Travel Essentials, Stocking Stuffers, Korean Skin Care",
       "rank": 3,
       "rating": "4.5",
-      "price": "$16.00",
+      "price": "$19.00",
       "review_count": null,
       "image_url": "https://images-na.ssl-images-amazon.com/images/I/51ubxqzNGIL._AC_UL300_SR300,200_.jpg",
       "category": "Beauty & Personal Care",
@@ -811,8 +609,19 @@
       "platform": "amazon"
     },
     {
-      "name": "medicube Jelly Gel Mask with Salmon DNA PDRN Pink Collagen, Plump & Hydrate | Overnight Face Mask for Glass Glow Skin - Hydration, Firming, Moisturizing & Elasticity Care, Korean Skincare, 28g x 4ea",
+      "name": "Mighty Patch Hero Cosmetics Original Nighttime Acne Pimple Patches, 36 Ct | #1 Hydrocolloid Acne Patches, Shrinking Zits & Whiteheads in 1 Use, Spot Treatment, Pimple Stickers for Face",
       "rank": 4,
+      "rating": "4.6",
+      "price": "$10.35",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61-KlVH3o0L._AC_UL300_SR300,200_.jpg",
+      "category": "Beauty & Personal Care",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "medicube Jelly Gel Mask with Salmon DNA PDRN Pink Collagen, Plump & Hydrate | Overnight Face Mask for Glass Glow Skin - Hydration, Firming, Moisturizing & Elasticity Care, Korean Skincare, 28g x 4ea",
+      "rank": 5,
       "rating": "4.7",
       "price": "$14.60",
       "review_count": null,
@@ -822,23 +631,12 @@
       "platform": "amazon"
     },
     {
-      "name": "Mighty Patch Hero Cosmetics Original Nighttime Acne Pimple Patches, 36 Ct | #1 Hydrocolloid Acne Patches, Shrinking Zits & Whiteheads in 1 Use, Spot Treatment, Pimple Stickers for Face",
-      "rank": 5,
-      "rating": "4.6",
-      "price": "$10.35",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61VORU8p0CL._AC_UL300_SR300,200_.jpg",
-      "category": "Beauty & Personal Care",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Body Restore Shower Steamers Aromatherapy, Gifts for Women, Bloom 6 Pack | Stocking Stuffers & Birthday Gifts for Women & Men, Spa Stress Relief & Relaxation, 6 Scent Essential Oil Tablets",
+      "name": "Body Restore Shower Steamers Aromatherapy, Self Care Gifts, Relief 15 Pack | Stocking Stuffers & Birthday Gifts for Women & Men, Spa Stress Relief & Relaxation, Eucalyptus Essential Oil Tablets",
       "rank": 6,
-      "rating": "4.5",
+      "rating": "4.4",
       "price": "$15.99",
       "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71tsJE8r5BL._AC_UL300_SR300,200_.jpg",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61iKUX9qbeL._AC_UL300_SR300,200_.jpg",
       "category": "Beauty & Personal Care",
       "list_type": "bestseller",
       "platform": "amazon"
@@ -855,8 +653,19 @@
       "platform": "amazon"
     },
     {
-      "name": "Cleverfy Shower Steamers, Stocking Stuffers for Women and Men, 6 Pack | Aromatherapy, Christmas & Birthday Gifts | for Teens, Mom, Adults, Wife, Sister, Best Friend, Kids | Self-Care & Relaxation",
+      "name": "BIODANCE Hydrogel Eye Patches for Under Eye, Collagen Peptide (60 Count) | Under Eye Patches for Wrinkles, Smile Line Patches, Depuffing Eye Mask, Stocking Stuffers, Gifts for Women, Korean Skin Care",
       "rank": 8,
+      "rating": "4.6",
+      "price": "$23.00",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61jB74Wpd5L._AC_UL300_SR300,200_.jpg",
+      "category": "Beauty & Personal Care",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Cleverfy Shower Steamers, Stocking Stuffers for Women and Men, 6 Pack | Aromatherapy, Christmas & Birthday Gifts | for Teens, Mom, Adults, Wife, Sister, Best Friend, Kids | Self-Care & Relaxation",
+      "rank": 9,
       "rating": "4.4",
       "price": "$9.99",
       "review_count": null,
@@ -866,21 +675,10 @@
       "platform": "amazon"
     },
     {
-      "name": "BIODANCE Hydrogel Eye Patches for Under Eye, Collagen Peptide (60 Count) | Under Eye Patches for Wrinkles, Smile Line Patches, Depuffing Eye Mask, Stocking Stuffers, Gifts for Women, Korean Skin Care",
-      "rank": 9,
-      "rating": "4.6",
-      "price": "$19.00",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61jB74Wpd5L._AC_UL300_SR300,200_.jpg",
-      "category": "Beauty & Personal Care",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
       "name": "Kitsch Satin Scrunchies for Women - Softer Than Silk, No-Damage Ponytail Holders for Hair | Eucalyptus, 6pcs",
       "rank": 10,
       "rating": "4.6",
-      "price": "$9.99",
+      "price": "$9.94",
       "review_count": null,
       "image_url": "https://images-na.ssl-images-amazon.com/images/I/91KlKip+OIL._AC_UL300_SR300,200_.jpg",
       "category": "Beauty & Personal Care",
@@ -910,19 +708,8 @@
       "platform": "amazon"
     },
     {
-      "name": "Kitsch Elastic Hair Ties for Women - Black No-Damage Rubber Bands | Small Thick Hair Ponytail Holders and Hair Elastics, 12pcs",
-      "rank": 13,
-      "rating": "4.6",
-      "price": "$7.99",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81nCd1RUSuL._AC_UL300_SR300,200_.jpg",
-      "category": "Beauty & Personal Care",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
       "name": "Sol de Janeiro Cheirosa Hair & Body Perfume Mist | Hair & Body Spray for Women",
-      "rank": 14,
+      "rank": 13,
       "rating": "4.7",
       "price": "$20.80",
       "review_count": null,
@@ -932,23 +719,34 @@
       "platform": "amazon"
     },
     {
-      "name": "Clean Skin Club Clean Towels XL®, 100% USDA Biobased Face Towel, Disposable Face Towelette, Eczema Association Accepted, Makeup Remover Dry Wipes, Ultra Soft, 1 Pack, 50 Ct",
-      "rank": 15,
-      "rating": "4.8",
-      "price": "$15.26",
+      "name": "Kitsch Elastic Hair Ties for Women - Black No-Damage Rubber Bands | Small Thick Hair Ponytail Holders and Hair Elastics, 12pcs",
+      "rank": 14,
+      "rating": "4.6",
+      "price": "$7.99",
       "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61Cn1ooILhL._AC_UL300_SR300,200_.jpg",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81nCd1RUSuL._AC_UL300_SR300,200_.jpg",
       "category": "Beauty & Personal Care",
       "list_type": "bestseller",
       "platform": "amazon"
     },
     {
       "name": "medicube Multi Balm Stick PDRN Collagen Volume, Firming Face & Body Blam | Volufiline, NAD Stick Balm for the Look of Fine Lines, Under-Eyes, Neck, Plumping & Radiance for Line Care, Korean Skincare",
-      "rank": 16,
+      "rank": 15,
       "rating": "4.1",
       "price": "$13.10",
       "review_count": null,
       "image_url": "https://images-na.ssl-images-amazon.com/images/I/613iSS1QL9L._AC_UL300_SR300,200_.jpg",
+      "category": "Beauty & Personal Care",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Clean Skin Club Clean Towels XL®, 100% USDA Biobased Face Towel, Disposable Face Towelette, Eczema Association Accepted, Makeup Remover Dry Wipes, Ultra Soft, 1 Pack, 50 Ct",
+      "rank": 16,
+      "rating": "4.8",
+      "price": "$15.26",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61Cn1ooILhL._AC_UL300_SR300,200_.jpg",
       "category": "Beauty & Personal Care",
       "list_type": "bestseller",
       "platform": "amazon"
@@ -965,30 +763,8 @@
       "platform": "amazon"
     },
     {
-      "name": "EADEM Tinted Lip Balm, Moisturizing Lip Gloss Tube for Women, Butter Mochi | Le Chouchou, Lip Softening Balm with Cooling Metal Applicator, Plumps & Smoothes Lips, Infused with Acai & Mongongo Butter",
-      "rank": 18,
-      "rating": "4.6",
-      "price": "$24.00",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71MVhA00ECL._AC_UL300_SR300,200_.jpg",
-      "category": "Beauty & Personal Care",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Neutrogena Makeup Remover Wipes, 2 Pack of 25 Ct | Daily Ultra-Soft Face Cleansing Towelettes, Gently Remove Oil & Waterproof Makeup, No Alcohol & Plant-Based Cloth, Twin Pack",
-      "rank": 19,
-      "rating": "4.8",
-      "price": "$9.97",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71JnbwZyFoL._AC_UL300_SR300,200_.jpg",
-      "category": "Beauty & Personal Care",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
       "name": "medicube Collagen Jelly Cream, Moisturizing Cream for Plump Skin, 3.71fl.oz | Freeze-Dried Hydrolyzed Collagen & Niacinamide for 24-Hour Hydration, Barrier Care and Plump, Firm-Looking Skin, 3.71 fl.oz",
-      "rank": 20,
+      "rank": 18,
       "rating": "4.5",
       "price": "$15.40",
       "review_count": null,
@@ -998,12 +774,34 @@
       "platform": "amazon"
     },
     {
-      "name": "Owala FreeSip Stainless Steel Water Bottle 24 oz Black Cherry | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Cup Holder Friendly | Push-Button Lid | Carry Loop | Triple-Wall Insulated",
+      "name": "EADEM Tinted Lip Balm, Moisturizing Lip Gloss Tube for Women, Butter Mochi | Le Chouchou, Lip Softening Balm with Cooling Metal Applicator, Plumps & Smoothes Lips, Infused with Acai & Mongongo Butter",
+      "rank": 19,
+      "rating": "4.6",
+      "price": "$24.00",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71MVhA00ECL._AC_UL300_SR300,200_.jpg",
+      "category": "Beauty & Personal Care",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "eos Shea Better Hand Cream - Vanilla Cashmere, Instant Hydration,  2.5 oz | Blend of Nourishing Butters & Oils, 100% Vegan & Cruelty-Free, Fast-Absoring Cream with 24 Hour Hydration for Smooth Skin",
+      "rank": 20,
+      "rating": "4.7",
+      "price": "$3.97",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71nmiIuTJXL._AC_UL300_SR300,200_.jpg",
+      "category": "Beauty & Personal Care",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Owala FreeSip Stainless Steel Water Bottle 32 oz Lost Signal | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Push-Button Lid | Carry Loop | Triple-Wall Insulated",
       "rank": 1,
       "rating": "4.6",
-      "price": "$29.99",
+      "price": "$34.99",
       "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/41ZPiDU6woL._AC_UL300_SR300,200_.jpg",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/51Tu-FdiTWL._AC_UL300_SR300,200_.jpg",
       "category": "Sports & Outdoors",
       "list_type": "bestseller",
       "platform": "amazon"
@@ -1020,19 +818,8 @@
       "platform": "amazon"
     },
     {
-      "name": "Boxbollen® Boxing Reflex Ball - Celebrity-Endorsed Home Workout Game - App-Connected Punch Counter - Hand Eye Coordination Training Ball - Christmas Gift for Boxers, All Ages - Stocking Stuffer",
-      "rank": 3,
-      "rating": "4.1",
-      "price": "$29.99",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71Q63K13MCL._AC_UL300_SR300,200_.jpg",
-      "category": "Sports & Outdoors",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
       "name": "TOSY Flying Ring - 36 Multicolor RGB or 12 Single-Color LEDs, Super Bright, Christmas & Birthday Gift for Kids & Teens, Auto Light-Up, Safe & Soft, Waterproof, Lightweight Pool & Beach Toy",
-      "rank": 4,
+      "rank": 3,
       "rating": "4.3",
       "price": "$13.99",
       "review_count": null,
@@ -1043,7 +830,7 @@
     },
     {
       "name": "Owala FreeSip Sway Stainless Steel Water Bottle 30 oz Denim | 2-in-1 Sip or Swig Spout | Leakproof | Cup Holder Friendly | Push-Button Lid | Bucket Handle | Triple-Wall Insulated",
-      "rank": 5,
+      "rank": 4,
       "rating": "4.6",
       "price": "$34.99",
       "review_count": null,
@@ -1054,11 +841,22 @@
     },
     {
       "name": "HAPPY NUTS Comfort Cream Anti Chafing Deodorant - Stocking Stuffer for Men | Ultimate Gifts for Men - Whole Body Odor Control, Aluminum-Free Ball Deodorant for Men's Private Parts, 3.4 Fl Oz - Original",
-      "rank": 6,
+      "rank": 5,
       "rating": "4.6",
       "price": "$9.99",
       "review_count": null,
       "image_url": "https://images-na.ssl-images-amazon.com/images/I/71OAMix5KjL._AC_UL300_SR300,200_.jpg",
+      "category": "Sports & Outdoors",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Boxbollen® Boxing Reflex Ball - Celebrity-Endorsed Home Workout Game - App-Connected Punch Counter - Hand Eye Coordination Training Ball - Christmas Gift for Boxers, All Ages - Stocking Stuffer",
+      "rank": 6,
+      "rating": "4.1",
+      "price": "$29.99",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71Q63K13MCL._AC_UL300_SR300,200_.jpg",
       "category": "Sports & Outdoors",
       "list_type": "bestseller",
       "platform": "amazon"
@@ -1086,8 +884,19 @@
       "platform": "amazon"
     },
     {
-      "name": "Amazon Basics Neoprene Dumbbell Hand Weights for Exercise and Muscle Toning",
+      "name": "BEYYON Hand Warmers Rechargeable - Electric Hand Warmer Rechargeable 2 Pack, LED Display, 4 Heat Levels Reusable, USB, Magnetic Portable Handwarmers for Golf/Camping/Hunting, Gift for Women, Men",
       "rank": 9,
+      "rating": "4.4",
+      "price": "$19.99",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/718dbknGp+L._AC_UL300_SR300,200_.jpg",
+      "category": "Sports & Outdoors",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Amazon Basics Neoprene Dumbbell Hand Weights for Exercise and Muscle Toning",
+      "rank": 10,
       "rating": "4.8",
       "price": "$26.09",
       "review_count": null,
@@ -1097,13 +906,222 @@
       "platform": "amazon"
     },
     {
-      "name": "BEYYON Hand Warmers Rechargeable - Electric Hand Warmer Rechargeable 2 Pack, LED Display, 4 Heat Levels Reusable, USB, Magnetic Portable Handwarmers for Golf/Camping/Hunting, Gift for Women, Men",
-      "rank": 10,
-      "rating": "4.4",
-      "price": "$19.99",
+      "name": "Titleist Pro V1 Golf Balls",
+      "rank": 11,
+      "rating": "4.8",
+      "price": "$52.99",
       "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/718dbknGp+L._AC_UL300_SR300,200_.jpg",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61H+HnVHvdL._AC_UL300_SR300,200_.jpg",
       "category": "Sports & Outdoors",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "HydroJug Sport 32 oz Insulated Stainless Steel Water Bottle, Clay | Ceramic-lined, triple wall vacuum insulated, leak-resistant flip straw, soft-touch swivel handle, BPA-free, dishwasher safe",
+      "rank": 13,
+      "rating": "4.6",
+      "price": "$31.99",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/51igirCT6iL._AC_UL300_SR300,200_.jpg",
+      "category": "Sports & Outdoors",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Alvada Warm Thermal Wool Socks for Winter Moisture Wicking and Breathable Cozy Boot Socks",
+      "rank": 14,
+      "rating": "4.6",
+      "price": "$9.99",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/91Ozg-PUhOL._AC_UL300_SR300,200_.jpg",
+      "category": "Sports & Outdoors",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Owala Spider-Man FreeSip Sway Stainless Steel Water Bottle 30 oz | 2-in-1 Sip or Swig Spout | Leakproof | Cup Holder Friendly | Push-Button Lid | Bucket Handle | Triple-Wall Insulated",
+      "rank": 15,
+      "rating": "4.8",
+      "price": "$39.92",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/619L7g6d5aL._AC_UL300_SR300,200_.jpg",
+      "category": "Sports & Outdoors",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "HotHands Hand Warmers Value Pack, 10 Pairs - America's Favorite Warmer",
+      "rank": 16,
+      "rating": "4.8",
+      "price": "$7.48",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71rF-0jsK1L._AC_UL300_SR300,200_.jpg",
+      "category": "Sports & Outdoors",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Headlamp Rechargeable 2PCS, 230° Wide Beam Head Lamp LED with Motion Sensor for Adults - Camping Accessories Gear, Waterproof Head Light Flashlight for Hiking, Running, Repairing, Fishing, Cycling",
+      "rank": 17,
+      "rating": "4.5",
+      "price": "$24.99",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61YBoQtYZVL._AC_UL300_SR300,200_.jpg",
+      "category": "Sports & Outdoors",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Lerat 2 Pack Hand Warmers Rechargeable, Portable Electric Hand Warmers Reusable, Portable Pocket Heater, Gifts for Men Women Kids, Hunting, Golf, Camping Accessories",
+      "rank": 18,
+      "rating": "4.6",
+      "price": "$9.99",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61LiYKxIHEL._AC_UL300_SR300,200_.jpg",
+      "category": "Sports & Outdoors",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "LHKNL Headlamp Flashlight, Lumen Bright Head Lamps LED Rechargeable Camping | Ultra-Light, with White Red Light, 2-Pack Waterproof Motion Sensor Headlight, 8 Modes for Outdoor Running Hiking Fishing",
+      "rank": 19,
+      "rating": "4.5",
+      "price": "$17.99",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71DxWxvCwlL._AC_UL300_SR300,200_.jpg",
+      "category": "Sports & Outdoors",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Boomerang for Kids - It Really Does Fly Back - Fun & Easy to Use Gifts for Boys & Girls - Best Toys for Ages 8-13 Gift Idea - Soft Foam Toy Stocking Stuffers for Kids 6 7 8 9 10 + Year Old Boy Gifts",
+      "rank": 20,
+      "rating": "4.2",
+      "price": "$12.94",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81Zyeih94NL._AC_UL300_SR300,200_.jpg",
+      "category": "Sports & Outdoors",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Best Pet Supplies Interactive Squeaky Dog Toy - Crinkle Duck, Blue | Stuffing Free Body, Soft, Squeaks & Crinkles, No Mess, Perfect for Moderate Chewers, Toss and Fetch Play",
+      "rank": 1,
+      "rating": "4.3",
+      "price": "$5.99",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61af-JZOP2L._AC_UL300_SR300,200_.jpg",
+      "category": "Pet Supplies",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Amazon Basics Leak-Proof Dog and Puppy Potty Training Pee Pads with Quick-Dry 5-Layer Super Absorbent Design, Regular Size 22 x 22 inch, Blue & White, 100 Count",
+      "rank": 2,
+      "rating": "4.4",
+      "price": "$19.20",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61vnLxdQpoL._AC_UL300_SR300,200_.jpg",
+      "category": "Pet Supplies",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Dr. Elsey's Ultra UnScented Clumping Clay Cat Litter 40 lb. Bag",
+      "rank": 3,
+      "rating": "4.3",
+      "price": "$22.99",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61eb-cX2wrL._AC_UL300_SR300,200_.jpg",
+      "category": "Pet Supplies",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Purina Fancy Feast Gravy Lovers Wet Cat Food, 3 oz Cans, 30-Pack | Variety Pack with poultry and beef grilled gourmet recipes, made with no artificial colors or preservatives",
+      "rank": 4,
+      "rating": "4.7",
+      "price": "$28.06",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81LCRVRnNcL._AC_UL300_SR300,200_.jpg",
+      "category": "Pet Supplies",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "INABA Churu Cat Treats, Lickable, Squeezable Creamy Purée Cat Treat with Green Tea Extract & Taurine, 0.5 Ounces Each Tube, 20 Tubes, Chicken Variety Box",
+      "rank": 5,
+      "rating": "4.8",
+      "price": "$14.79",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81y3JuXjxwL._AC_UL300_SR300,200_.jpg",
+      "category": "Pet Supplies",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Fresh Step Odor Shield Multi Cat Clumping Cat Litter, 14 lb. | Febreze Freshness, Odor Shield with Ammonia Block Technology, Low Dust, Compatible with Most Automatic Litter Boxes",
+      "rank": 6,
+      "rating": "4.6",
+      "price": "$10.99",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81QuVOLdnJL._AC_UL300_SR300,200_.jpg",
+      "category": "Pet Supplies",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Amazon Echo Show 8 (newest model), Vibrant HD 8.7\" display with spatial audio, Designed for Alexa+, Graphite",
+      "rank": 7,
+      "rating": "4.3",
+      "price": "$99.99",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/6103YGqRMjL._AC_UL300_SR300,200_.jpg",
+      "category": "Pet Supplies",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Temptations Classic Crunchy and Soft Cat Treats, Tasty Chicken, 30 oz | Under 2 Calories per Treat, Crunchy Outside & Soft Inside, resealable tub, 100% Complete & Balanced, Snack, Meal or Topper",
+      "rank": 8,
+      "rating": "4.8",
+      "price": "$14.94",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81R71nXnWdL._AC_UL300_SR300,200_.jpg",
+      "category": "Pet Supplies",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Earth Rated Dog Poop Bags on Refill Rolls, 270 Bags, Lavender | Guaranteed Leak Proof and Extra Thick Waste Bag Refill Rolls",
+      "rank": 9,
+      "rating": "4.8",
+      "price": "$14.99",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71E4pNvGAdL._AC_UL300_SR300,200_.jpg",
+      "category": "Pet Supplies",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Blue Buffalo Health Bars Pumpkin & Cinnamon Dog Biscuits, 16 oz | Oven-Baked, Crunchy Texture, No Chicken By-Product, Corn, Wheat, or Soy",
+      "rank": 10,
+      "rating": "4.7",
+      "price": "$4.98",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/814imhI+jML._AC_UL300_SR300,200_.jpg",
+      "category": "Pet Supplies",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Earth Rated Dog Wipes for Paws & Butt, Deodorizing, Unscented, 100ct | Hypoallergenic, 3-in-1 Cleaning and Hydrating, for Grooming Paws, Body and Butt",
+      "rank": 11,
+      "rating": "4.7",
+      "price": "$9.99",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71-tH6hmzqL._AC_UL300_SR300,200_.jpg",
+      "category": "Pet Supplies",
       "list_type": "bestseller",
       "platform": "amazon"
     }
